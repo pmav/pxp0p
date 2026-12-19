@@ -72,6 +72,7 @@ public class FrameRendered
                 case SQUARE -> new SquareForm();
                 case CIRCLE -> new CircleForm();
                 case TRIANGLE -> new TriangleForm();
+                case LINE -> new LineForm();
                 case POLLY -> new PollyForm();
                 case SEMICIRCLE -> new SemiCircleForm();
                 case DEBUG -> new DebugForm();

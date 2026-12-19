@@ -1,5 +1,6 @@
 package eu.pmav.pxp0p;
 
+import eu.pmav.pxp0p.frameconfiguration.impl.LineFrameConfigurationGenerator;
 import eu.pmav.pxp0p.frameconfiguration.impl.OlympicsFrameConfigurationGenerator;
 import eu.pmav.pxp0p.frameconfiguration.impl.examples.semicircle.*;
 import eu.pmav.pxp0p.frameconfiguration.model.FrameConfiguration;
@@ -28,7 +29,8 @@ public class Main
         // Create frame configurations
         List<FrameConfiguration> frameConfigurations = new ArrayList<>();
 
-        frameConfigurations.addAll((new OlympicsFrameConfigurationGenerator()).generateConfigurations());
+        //frameConfigurations.addAll((new OlympicsFrameConfigurationGenerator()).generateConfigurations());
+        frameConfigurations.addAll((new LineFrameConfigurationGenerator()).generateConfigurations());
 
         //frameConfigurations.addAll((new CuidadoComOCaoManualGenerator()).generateConfigurations());
         //frameConfigurations.addAll((new InstagramManualGenerator()).generateConfigurations());

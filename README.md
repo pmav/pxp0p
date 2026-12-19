@@ -15,21 +15,21 @@ For max fun, mix all of them! 🚀🌈🛸
 
 List of features supported by each type of object:
 
-| Features / Forms       | Square | Circle | Triangle | Semi-circle |
-|------------------------|--------|--------|----------|-------------|
-| Size variation         | Yes    | Yes    | Yes      | Yes         |
-| Position variation     | Yes    | Yes    | Yes      | Yes         |
-| Fill color             | Yes    | Yes    | Yes      | Yes         |
-| Transparency           | Yes    | Yes    | Yes      | Yes         |
-| Rotation (any angle)   | Yes    | No     | Yes      | Yes         |
-| Stroke size            | Yes    | Yes    | Yes      | Yes         |
-| Stroke color           | Yes    | Yes    | Yes      | Yes         |
-| Cuts                   | Yes    | Yes    | Yes      | No          |
-| Cuts size              | Yes    | Yes    | Yes      | No          |
-| Cuts color             | Yes    | Yes    | Yes      | No          |
-| Center object          | Yes    | Yes    | Yes      | Yes         |
-| Center object size     | Yes    | Yes    | Yes      | Yes         |
-| Center object color    | Yes    | Yes    | Yes      | Yes         |
+| Features / Forms       | Square | Circle | Triangle | Semi-circle | Line |
+|------------------------|--------|--------|----------|-------------|------|
+| Size variation         | Yes    | Yes    | Yes      | Yes         | Yes  |
+| Position variation     | Yes    | Yes    | Yes      | Yes         | Yes  |
+| Fill color             | Yes    | Yes    | Yes      | Yes         | No   |
+| Transparency           | Yes    | Yes    | Yes      | Yes         | Yes  |
+| Rotation (any angle)   | Yes    | No     | Yes      | Yes         | Yes  |
+| Stroke size            | Yes    | Yes    | Yes      | Yes         | Yes  |
+| Stroke color           | Yes    | Yes    | Yes      | Yes         | Yes  |
+| Cuts                   | Yes    | Yes    | Yes      | No          | No   |
+| Cuts size              | Yes    | Yes    | Yes      | No          | No   |
+| Cuts color             | Yes    | Yes    | Yes      | No          | No   |
+| Center object          | Yes    | Yes    | Yes      | Yes         | No   |
+| Center object size     | Yes    | Yes    | Yes      | Yes         | No   |
+| Center object color    | Yes    | Yes    | Yes      | Yes         | No   |
 
 ---
 

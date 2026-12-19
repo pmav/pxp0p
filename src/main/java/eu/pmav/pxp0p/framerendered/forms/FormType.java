@@ -5,6 +5,7 @@ public enum FormType
     CIRCLE,
     SQUARE,
     TRIANGLE,
+    LINE,
     POLLY,
     SEMICIRCLE,
     DEBUG,
