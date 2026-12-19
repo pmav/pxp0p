@@ -55,6 +55,16 @@ make run
 
 ---
 
+### Run with Docker
+Build the image and run the generator, saving generated PNGs to a local `output` directory:
+```
+docker build -t pxp0p .
+mkdir -p output
+docker run --rm -v "$(pwd)/output:/app/tmp:Z" pxp0p
+```
+
+The container uses a virtual display for Processing and writes generated images to `/app/tmp`.
+
 ### TODO
 - Abstract common code in Forms
 - Add save path to command line args
