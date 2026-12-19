@@ -1,11 +1,13 @@
-FROM maven:3.10.3-eclipse-temurin-27 AS build
+FROM maven:3.10.3-eclipse-temurin-25 AS build
 
 WORKDIR /workspace
 COPY pom.xml .
+COPY mvnw .
+COPY .mvn .mvn
 COPY src ./src
-RUN mvn -B package
+RUN ./mvnw -B package
 
-FROM eclipse-temurin:27-jre
+FROM eclipse-temurin:25-jre
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends xvfb libxrender1 libxtst6 libxi6 \

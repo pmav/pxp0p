@@ -1,5 +1,7 @@
+.PHONY: build run
+
 build:
-	mvn clean package
+	./mvnw clean package
 
 run:
 	java -jar target/pxp0p.jar
