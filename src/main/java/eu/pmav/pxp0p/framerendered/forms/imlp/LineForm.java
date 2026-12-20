@@ -36,27 +36,29 @@ public class LineForm extends Form
                 ? frameConfiguration.getAlphaFunction().run(frameIndex)
                 : 255;
 
+        final float rotation = frameConfiguration.getRotateFunction() != null
+                ? frameConfiguration.getRotateFunction().run(frameIndex)
+                : 0f;
+        final float angle = PApplet.radians(45f + rotation);
+        final float directionX = PApplet.cos(angle);
+        final float directionY = PApplet.sin(angle);
+        final float halfExtent = size / 2f;
+        final float halfLength = halfExtent
+                / Math.max(Math.abs(directionX), Math.abs(directionY));
+        final float centerX = x + halfExtent;
+        final float centerY = y + halfExtent;
+
         // Draw
         int[] colors = frameConfiguration.getColorsForm().get(FormType.LINE);
         applet.pushStyle();
-        applet.pushMatrix();
-
-        // Rotate (first translate to center of object)
-        if (frameConfiguration.getRotateFunction() != null)
-        {
-            final int xCenter = x + size / 2;
-            final int yCenter = y + size / 2;
-            applet.translate(xCenter, yCenter);
-            applet.rotate(PApplet.radians(frameConfiguration.getRotateFunction().run(frameIndex)));
-            x = x - xCenter; // Offset x based on translation
-            y = y - yCenter; // Offset y based on translation
-        }
-
         applet.stroke(colors[Utils.getRandomInt(colors.length)], alpha);
         applet.strokeWeight(Math.max(1, frameConfiguration.getStrokeSize()));
-        applet.line(x, y, x + size, y + size);
+        applet.line(
+                centerX - directionX * halfLength,
+                centerY - directionY * halfLength,
+                centerX + directionX * halfLength,
+                centerY + directionY * halfLength);
 
-        applet.popMatrix();
         applet.popStyle();
     }
 }
