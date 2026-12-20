@@ -1,11 +1,13 @@
+# syntax=docker/dockerfile:1
 FROM maven:3.10.3-eclipse-temurin-25 AS build
 
 WORKDIR /workspace
-COPY pom.xml .
-COPY mvnw .
+COPY pom.xml mvnw ./
 COPY .mvn .mvn
+RUN --mount=type=cache,target=/root/.m2 ./mvnw -B dependency:go-offline
+
 COPY src ./src
-RUN ./mvnw -B package
+RUN --mount=type=cache,target=/root/.m2 ./mvnw -B package
 
 FROM eclipse-temurin:25-jre
 

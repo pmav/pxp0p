@@ -1,7 +1,8 @@
 .PHONY: build run
 
 build:
-	./mvnw clean package
+	docker build -t pxp0p .
 
 run:
-	java -jar target/pxp0p.jar
+	mkdir -p output
+	docker run --rm -v "$(CURDIR)/output:/app/tmp:Z" pxp0p

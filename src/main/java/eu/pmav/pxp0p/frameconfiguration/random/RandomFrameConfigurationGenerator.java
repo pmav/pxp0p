@@ -7,7 +7,6 @@ import eu.pmav.pxp0p.utils.Utils;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
-import java.util.Set;
 
 public class RandomFrameConfigurationGenerator
 {
@@ -102,25 +101,6 @@ public class RandomFrameConfigurationGenerator
         return frameConfigurations;
     }
 
-    private FormType[] getRandomFormTypes()
-    {
-        int count = getRandomInt(1, 3);
-        FormType[] formsTypes = new FormType[count];
-
-        for (int i = 0; i < formsTypes.length; i++)
-        {
-            formsTypes[i] = getRandomFormType();
-        }
-
-        return formsTypes;
-    }
-
-    private FormType getRandomFormType()
-    {
-        int x = r.nextInt(FormType.class.getEnumConstants().length);
-        return FormType.class.getEnumConstants()[x];
-    }
-
     private int getRandomInt(int min, int max)
     {
         return r.nextInt((max - min) + 1) + min;
@@ -139,11 +119,6 @@ public class RandomFrameConfigurationGenerator
     private int getRandomColor()
     {
         return colorsPool[getRandomInt(0, colorsPool.length - 1)];
-
-//        return (int) ((r.nextFloat() * Math.pow(2, 8)) // blue
-//                + (r.nextFloat() * Math.pow(2, 16)) // green
-//                + (r.nextFloat() * Math.pow(2, 24)))  // red
-//                + 0xff000000;
     }
 
     private int[] getRandomColors(int count)

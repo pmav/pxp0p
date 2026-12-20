@@ -42,29 +42,13 @@ Examples of features being applied to each form:
 
 ---
 
-### Run
-This project uses the Maven Wrapper to create an uber jar with all dependencies. It downloads the configured Maven version, so a separate Maven installation is not required:
+### Run with Docker
+Docker is required. Build the image and run the generator with:
 ```
 make build
-```
-
-After building the uber jar you can run it:
-```
 make run
 ```
-
----
-
-### Run with Docker
-Build the image and run the generator, saving generated PNGs to a local `output` directory:
-```
-docker build -t pxp0p .
-mkdir -p output
-docker run --rm -v "$(pwd)/output:/app/tmp" pxp0p
-```
-
-The container uses a virtual display for Processing and writes generated images to `/app/tmp`.
-On SELinux-enabled Linux hosts, add `:Z` to the volume mount (for example, `-v "$(pwd)/output:/app/tmp:Z"`).
+Generated PNGs are saved to the local `output` directory. The container uses a virtual display for Processing.
 
 ### TODO
 - Abstract common code in Forms

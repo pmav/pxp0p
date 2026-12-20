@@ -1,8 +1,6 @@
 package eu.pmav.pxp0p;
 
-import eu.pmav.pxp0p.frameconfiguration.impl.LineFrameConfigurationGenerator;
-import eu.pmav.pxp0p.frameconfiguration.impl.OlympicsFrameConfigurationGenerator;
-import eu.pmav.pxp0p.frameconfiguration.impl.examples.semicircle.*;
+import eu.pmav.pxp0p.frameconfiguration.impl.examples.line.*;
 import eu.pmav.pxp0p.frameconfiguration.model.FrameConfiguration;
 import eu.pmav.pxp0p.utils.ExitHandler;
 import eu.pmav.pxp0p.utils.Utils;
@@ -30,7 +28,7 @@ public class Main
         List<FrameConfiguration> frameConfigurations = new ArrayList<>();
 
         //frameConfigurations.addAll((new OlympicsFrameConfigurationGenerator()).generateConfigurations());
-        frameConfigurations.addAll((new LineFrameConfigurationGenerator()).generateConfigurations());
+        //frameConfigurations.addAll((new LineFrameConfigurationGenerator()).generateConfigurations());
 
         //frameConfigurations.addAll((new CuidadoComOCaoManualGenerator()).generateConfigurations());
         //frameConfigurations.addAll((new InstagramManualGenerator()).generateConfigurations());
@@ -86,6 +84,14 @@ public class Main
         //frameConfigurations.addAll((new SemiCircle06ConfigurationGenerator()).generateConfigurations());
         //frameConfigurations.addAll((new SemiCircle07ConfigurationGenerator()).generateConfigurations());
         //frameConfigurations.addAll((new SemiCircle08ConfigurationGenerator()).generateConfigurations());
+
+        // Line variations
+        frameConfigurations.addAll((new Line01ConfigurationGenerator()).generateConfigurations());
+        frameConfigurations.addAll((new Line02ConfigurationGenerator()).generateConfigurations());
+        frameConfigurations.addAll((new Line03ConfigurationGenerator()).generateConfigurations());
+        frameConfigurations.addAll((new Line04ConfigurationGenerator()).generateConfigurations());
+        frameConfigurations.addAll((new Line05ConfigurationGenerator()).generateConfigurations());
+        frameConfigurations.addAll((new Line06ConfigurationGenerator()).generateConfigurations());
 
         // Render each frame on a new Applet
         AtomicInteger frameNumber = new AtomicInteger(1);
