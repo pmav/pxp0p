@@ -20,10 +20,10 @@ List of features supported by each type of object:
 | Size variation         | Yes    | Yes    | Yes      | Yes         | Yes  |
 | Position variation     | Yes    | Yes    | Yes      | Yes         | Yes  |
 | Fill color             | Yes    | Yes    | Yes      | Yes         | No   |
-| Transparency           | Yes    | Yes    | Yes      | Yes         | Yes  |
+| Transparency           | Yes    | Yes    | Yes      | Yes         | No   |
 | Rotation (any angle)   | Yes    | No     | Yes      | Yes         | Yes  |
 | Stroke size            | Yes    | Yes    | Yes      | Yes         | Yes  |
-| Stroke color           | Yes    | Yes    | Yes      | Yes         | Yes  |
+| Stroke color           | Yes    | Yes    | Yes      | Yes         | No   |
 | Cuts                   | Yes    | Yes    | Yes      | No          | No   |
 | Cuts size              | Yes    | Yes    | Yes      | No          | No   |
 | Cuts color             | Yes    | Yes    | Yes      | No          | No   |
@@ -39,6 +39,7 @@ Examples of features being applied to each form:
 - [Circle](examples/circle/README.md)
 - [Triangle](examples/triangle/README.md)
 - [Semi-circle](examples/semicircle/README.md)
+- [Line](examples/line/README.md)
 
 ---
 

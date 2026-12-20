@@ -42,22 +42,21 @@ public class Line06ConfigurationGenerator extends FrameConfigurationGenerator
         List<FormType> formTypes = List.of(FormType.LINE);
         fc = applyParameter(fc, List.of(formTypes), (c, v) -> c.setFormTypes((List<FormType>) v));
         fc = applyParameter(fc, List.of(new int[]{colorWhite}), (c, v) -> c.addColorsForm(FormType.LINE, (int[]) v));
-        fc = applyParameter(fc, List.of(3), (c, v) -> c.setStrokeSize((int) v));
 
         // Size
-        //FrameConfiguration.FloatFunction sizeTransformFunction = (frameIndex) -> Utils.getRandomFloat(0.8f, 1.2f);
-        //fc = applyParameter(fc, List.of(sizeTransformFunction), (c, v) -> c.setSizeTransformFunction((FrameConfiguration.FloatFunction) v));
+        FrameConfiguration.FloatFunction sizeTransformFunction = (frameIndex) -> Utils.getRandomFloat(0.8f, 1.2f);
+        fc = applyParameter(fc, List.of(sizeTransformFunction), (c, v) -> c.setSizeTransformFunction((FrameConfiguration.FloatFunction) v));
 
         // Position
-        //FrameConfiguration.IntFunction xVariationFunction = (frameIndex) -> Math.round((Utils.getRandomFloat(-20, 20)));
-        //fc = applyParameter(fc, List.of(xVariationFunction), (c, v) -> c.setxVariationFunction((FrameConfiguration.IntFunction) v));
+        FrameConfiguration.IntFunction xVariationFunction = (frameIndex) -> Math.round((Utils.getRandomFloat(-20, 20)));
+        fc = applyParameter(fc, List.of(xVariationFunction), (c, v) -> c.setxVariationFunction((FrameConfiguration.IntFunction) v));
 
-        //FrameConfiguration.IntFunction yVariationFunction = (frameIndex) -> Math.round((Utils.getRandomFloat(-20, 20)));
-        //fc = applyParameter(fc, List.of(yVariationFunction), (c, v) -> c.setyVariationFunction((FrameConfiguration.IntFunction) v));
+        FrameConfiguration.IntFunction yVariationFunction = (frameIndex) -> Math.round((Utils.getRandomFloat(-20, 20)));
+        fc = applyParameter(fc, List.of(yVariationFunction), (c, v) -> c.setyVariationFunction((FrameConfiguration.IntFunction) v));
 
         // Rotation
-        //FrameConfiguration.FloatFunction rotationFunction = (frameIndex) -> 15f * frameIndex;
-        //fc = applyParameter(fc, List.of(rotationFunction), (c, v) -> c.setRotateFunction((FrameConfiguration.FloatFunction) v));
+        FrameConfiguration.FloatFunction rotationFunction = (frameIndex) -> 45f * frameIndex;
+        fc = applyParameter(fc, List.of(rotationFunction), (c, v) -> c.setRotateFunction((FrameConfiguration.FloatFunction) v));
 
         System.out.printf("Generated %s Frame configurations...%n", fc.size());
         fc.forEach(c -> System.out.printf(c.toString()));
